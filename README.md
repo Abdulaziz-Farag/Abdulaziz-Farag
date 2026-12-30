@@ -1,31 +1,50 @@
 # Hi, I'm Abdulaziz Farag
 
-**Python developer and independent security researcher** with a background in pharmacy.
-I build tools where **security, AI and healthcare** meet, and I hunt bugs on Intigriti.
-5+ years of hands-on programming (freelance work and personal projects).
+**Pharmacy Professional with 5+ years of professional healthcare experience**, combining healthcare knowledge with technical skills developed through self-directed learning and hands-on software development projects.
 
-Open to **remote work** (Python and security roles) and freelance projects.
+I build practical applications in **Python, SQL, healthcare AI, data processing, and automation**, with an interest in connecting healthcare expertise with AI evaluation and software engineering.
 
-## Featured projects
+I also explore web application security and LLM security, and participate in bug bounty programs on Intigriti.
+
+**Open to international remote opportunities**, particularly in healthcare AI evaluation, medical data quality, Arabic data annotation, Python automation, and technical projects.
+
+## Featured Projects
 
 | Project | What it does | Stack |
 |---|---|---|
-| [LLMSec Tester](https://github.com/Abdulaziz-Farag/llmsec-tester) | Security tests for LLM apps mapped to the OWASP LLM Top 10, with Arabic attack payloads | Python, httpx |
-| [WebSec Scanner](https://github.com/Abdulaziz-Farag/websec-scanner) | Passive web security scanner exposed as a REST API | FastAPI, Docker, GitHub Actions |
-| [BountyBoard](https://github.com/Abdulaziz-Farag/bountyboard) | Full-stack tracker for bug bounty programs, findings and payouts | React, TypeScript, FastAPI, JWT |
-| [PharmaCheck AI](https://github.com/Abdulaziz-Farag/pharmacheck-ai) | Drug-interaction evidence from FDA labels, explained in Arabic and English | FastAPI, Claude API |
-| [PharmaEval-AR](https://github.com/Abdulaziz-Farag/pharmaeval-ar) | Benchmark harness for LLM pharmacy knowledge in Arabic, with fictional-drug hallucination traps | Python, pydantic |
+| [PharmaCheck AI](https://github.com/Abdulaziz-Farag/pharmacheck-ai) | Provides drug-interaction evidence from FDA labels, explained in Arabic and English. | FastAPI, Claude API |
+| [PharmaEval-AR](https://github.com/Abdulaziz-Farag/pharmaeval-ar) | Benchmark harness for evaluating LLM pharmacy knowledge in Arabic, including fictional-drug hallucination tests. | Python, Pydantic |
+| [LLMSec Tester](https://github.com/Abdulaziz-Farag/llmsec-tester) | Security tests for LLM applications mapped to the OWASP LLM Top 10, including Arabic test payloads. | Python, httpx |
+| [WebSec Scanner](https://github.com/Abdulaziz-Farag/websec-scanner) | Passive web security scanner exposed as a REST API. | FastAPI, Docker |
+| [BountyBoard](https://github.com/Abdulaziz-Farag/bountyboard) | Full-stack tracker for bug bounty programs, findings, and payouts. | React, TypeScript, FastAPI, JWT |
 
-## Tech
+## Technical Skills
 
-Python · FastAPI · React · TypeScript · SQL · JavaScript · Docker · GitHub Actions ·
-web scraping (Scrapy, Selenium, BeautifulSoup) · Claude and OpenAI APIs · C++ · Go (basics)
+**Programming:** Python, C++, JavaScript, SQL
 
-## Security
+**Backend & Web:** FastAPI, HTML, CSS, React, TypeScript
 
-Active bug bounty hunting on Intigriti. Interests: web application security,
-LLM application security (OWASP LLM Top 10), recon automation.
+**Data & Automation:** Pandas, NumPy, Matplotlib, web scraping, Selenium, BeautifulSoup
+
+**AI Integration:** Claude API, OpenAI API, LLM evaluation, prompt engineering
+
+**Security:** OWASP LLM Top 10, web application security, security testing
+
+**Tools:** GitHub, Docker, GitHub Actions
+
+## Healthcare Background
+
+- 5+ years of professional experience in the pharmacy sector.
+- Healthcare and pharmaceutical subject-matter knowledge.
+- Interest in medical AI evaluation and healthcare data quality.
+- Development of practical healthcare-focused AI tools.
+
+## Languages
+
+- Arabic: Native (Libyan dialect).
+- English: Intermediate.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/azoo-frag-742430315)
+- [GitHub](https://github.com/Abdulaziz-Farag)
+- [LinkedIn](https://www.linkedin.com/in/azoo-frag-742430315)
